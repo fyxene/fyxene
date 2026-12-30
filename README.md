@@ -11,7 +11,7 @@ Former Programming Head for [FRC Team 5940 BREAD](https://github.com/BREAD5940).
 
 ### Highlights
 
-**[d.arc](https://github.com/fyxene/d.arc-25-26)**: BeagleBone Blue running C, reading IMU/barometer/encoder hardware, serving a live browser dashboard over REST, and executing calibration flights autonomously.
+**[d.arc](https://github.com/dtech-rocketry)**: BeagleBone Blue running C, reading IMU/barometer/encoder hardware, serving a live browser dashboard over REST, and executing calibration flights autonomously.
 
 **[Pathfinder](https://github.com/fyxene/Pathfinder)**: MicroPython GPS trail navigator on a Raspberry Pi Pico. Parses GeoJSON trail data on-device, reads a magnetometer compass over I2C, and drives an 8-LED NeoPixel ring to point toward the nearest waypoint. Runs on battery.
 
